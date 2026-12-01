@@ -24,11 +24,11 @@ a[href^="#"] {
 }
 
 /* Styles pour les cartes de projets */
-#projectContainer > div > div {
+#projectContainer > div > article {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-#projectContainer > div > div:hover {
+#projectContainer > div > article:hover {
     transform: translateY(-5px);
 }
 

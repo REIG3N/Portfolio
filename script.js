@@ -77,19 +77,12 @@ if (typeof ScrollReveal !== 'undefined') {
     interval: 100
   });
 
-  // Section Compétences - révéler le titre et les icônes
-  sr.reveal('#skillsContainer > h2', {
+  // Section Parcours
+  sr.reveal('#parcoursContainer > h2, #parcoursContainer > div > div', {
     delay: 200,
     opacity: 0,
-    duration: 600
-  });
-
-  sr.reveal('#skillsContainer > div > div', {
-    delay: 300,
-    opacity: 0,
-    scale: 0.9,
     duration: 600,
-    interval: 50
+    interval: 100
   });
 
   // Section Projets - révéler le titre et les cartes
@@ -99,7 +92,7 @@ if (typeof ScrollReveal !== 'undefined') {
     duration: 600
   });
 
-  sr.reveal('#projectContainer > div > div', {
+  sr.reveal('#projectContainer > div > article', {
     delay: 300,
     opacity: 0,
     scale: 0.95,
